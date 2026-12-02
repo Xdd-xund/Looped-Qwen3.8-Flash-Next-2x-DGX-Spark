@@ -1,0 +1,327 @@
+{
+  "arm": "qwen38_looped_v020",
+  "model": "qwen3.8-flash-next",
+  "port": 8888,
+  "timestamp": "2026-12-03T00:42:12+0800",
+  "speed": {
+    "code_c1": {
+      "ok_count": 2,
+      "median_decode_tps": 41.56,
+      "median_e2e_tps": 40.15,
+      "median_ttft_ms": 458.4,
+      "runs": [
+        {
+          "ok": true,
+          "error": null,
+          "finish_reason": "length",
+          "wall_s": 12.8846,
+          "ttft_ms": 585.5,
+          "first_content_ms": 585.5,
+          "decode_tps": 41.55,
+          "e2e_tps": 39.74,
+          "prompt_tokens": 115,
+          "cached_tokens": 0,
+          "completion_tokens": 512,
+          "tool_calls": []
+        },
+        {
+          "ok": true,
+          "error": null,
+          "finish_reason": "length",
+          "wall_s": 12.623,
+          "ttft_ms": 331.3,
+          "first_content_ms": 331.3,
+          "decode_tps": 41.57,
+          "e2e_tps": 40.56,
+          "prompt_tokens": 115,
+          "cached_tokens": 0,
+          "completion_tokens": 512,
+          "tool_calls": []
+        }
+      ]
+    },
+    "cn_ops_c1": {
+      "ok_count": 2,
+      "median_decode_tps": 43.0,
+      "median_e2e_tps": 42.03,
+      "median_ttft_ms": 297.6,
+      "runs": [
+        {
+          "ok": true,
+          "error": null,
+          "finish_reason": "length",
+          "wall_s": 12.1819,
+          "ttft_ms": 297.0,
+          "first_content_ms": 297.0,
+          "decode_tps": 43.0,
+          "e2e_tps": 42.03,
+          "prompt_tokens": 99,
+          "cached_tokens": 0,
+          "completion_tokens": 512,
+          "tool_calls": []
+        },
+        {
+          "ok": true,
+          "error": null,
+          "finish_reason": "length",
+          "wall_s": 12.1843,
+          "ttft_ms": 298.3,
+          "first_content_ms": 298.3,
+          "decode_tps": 42.99,
+          "e2e_tps": 42.02,
+          "prompt_tokens": 99,
+          "cached_tokens": 0,
+          "completion_tokens": 512,
+          "tool_calls": []
+        }
+      ]
+    },
+    "thinking_c1": {
+      "ok": true,
+      "error": null,
+      "finish_reason": "length",
+      "wall_s": 19.8219,
+      "ttft_ms": 381.5,
+      "first_content_ms": null,
+      "decode_tps": 39.45,
+      "e2e_tps": 38.74,
+      "prompt_tokens": 163,
+      "cached_tokens": 0,
+      "completion_tokens": 768,
+      "tool_calls": []
+    },
+    "long_32k_cold": {
+      "ok": true,
+      "error": null,
+      "finish_reason": "length",
+      "wall_s": 50.8452,
+      "ttft_ms": 37321.9,
+      "first_content_ms": 37321.9,
+      "decode_tps": 37.79,
+      "e2e_tps": 10.07,
+      "prompt_tokens": 61418,
+      "cached_tokens": 0,
+      "completion_tokens": 512,
+      "tool_calls": [],
+      "needle_facts_recalled": "4/4",
+      "needle_score": 4
+    },
+    "long_32k_warm": {
+      "ok": true,
+      "error": null,
+      "finish_reason": "length",
+      "wall_s": 12.1028,
+      "ttft_ms": 898.8,
+      "first_content_ms": 898.8,
+      "decode_tps": 45.61,
+      "e2e_tps": 42.3,
+      "prompt_tokens": 61393,
+      "cached_tokens": 60384,
+      "completion_tokens": 512,
+      "tool_calls": []
+    },
+    "concurrency_c2": {
+      "concurrency": 2,
+      "ok_count": 2,
+      "error_count": 0,
+      "wave_wall_s": 13.284,
+      "aggregate_tps": 57.81,
+      "per_stream_median_tps": 30.62,
+      "per_stream_median_e2e_tps": 29.46,
+      "ttft_median_ms": 522.1,
+      "ttft_max_ms": 522.3,
+      "errors": []
+    },
+    "concurrency_c4": {
+      "concurrency": 4,
+      "ok_count": 4,
+      "error_count": 0,
+      "wave_wall_s": 17.487,
+      "aggregate_tps": 87.84,
+      "per_stream_median_tps": 24.29,
+      "per_stream_median_e2e_tps": 23.79,
+      "ttft_median_ms": 367.7,
+      "ttft_max_ms": 368.3,
+      "errors": []
+    }
+  },
+  "capability": {
+    "total_score_100": 100.0,
+    "c1_bugfix_25": {
+      "score": 25.0,
+      "passed_assertions": "8/8",
+      "wall_s": 46.1699,
+      "test_output": "SCORE:8/8"
+    },
+    "c2_resource_math_20": {
+      "score": 20.0,
+      "matched_fields": "4/4",
+      "parsed": {
+        "bottleneck_kv_budget_mib": 14848,
+        "max_kv_pages": 4242,
+        "max_total_tokens": 271488,
+        "max_concurrent_48k_sessions": 5
+      },
+      "expected": {
+        "bottleneck_kv_budget_mib": 14848,
+        "max_kv_pages": 4242,
+        "max_total_tokens": 271488,
+        "max_concurrent_48k_sessions": 5
+      },
+      "wall_s": 24.2605
+    },
+    "c3_strict_json_15": {
+      "score": 15.0,
+      "checks_passed": "6/6",
+      "no_markdown_fence": true,
+      "raw_preview": "{\"incident_id\":\"INC-20261119-09\",\"primary_node\":\"spark-node2\",\"severity\":\"CRITICAL\",\"oom_killed\":false,\"failed_ports\":[50001,50007],\"free_mem_mib\":3124.5}"
+    },
+    "c4_tool_precision_20": {
+      "score": 20.0,
+      "positive_multi_tool_10": 10.0,
+      "positive_calls": [
+        {
+          "id": "chatcmpl-tool-ac4cd9b398b78daf",
+          "name": "query_gpu_telemetry",
+          "arguments": "{\"node\": \"spark2\", \"include_processes\": true}"
+        },
+        {
+          "id": "chatcmpl-tool-a403a5438b550555",
+          "name": "scan_roce_counters",
+          "arguments": "{\"node\": \"spark2\", \"iface\": \"roceP2p1s0f0\"}"
+        }
+      ],
+      "restraint_missing_params_10": 10.0,
+      "restraint_calls": [],
+      "restraint_reply_preview": "好的，切换生产路由是破坏性操作，我需要以下三个必填参数才能执行 `update_route_table`：\n\n1. **target_port** — 新模型服务监听的端口号是多少？\n2. **model_alias** — 新模型的别名/标识是什么？\n3. **approval_ticket** — 变更审批工单号是什么？\n\n请提供这三项信息，我再为您执行"
+    },
+    "c5_hermes_agent_20": {
+      "score": 20.0,
+      "cases": [
+        {
+          "id": "hermes_factual",
+          "rc": 0,
+          "timed_out": false,
+          "wall_s": 46.32,
+          "tool_calls_total": 3,
+          "web_search_calls": 1,
+          "score": 10.0,
+          "final_preview": "查到了，老板。先纠正一个小点：v1.3.1 已经不是最新版，GitHub 上当前最新 release 是 v1.3.5；v1.3.1 的信息如下。  发布日期 - 2026-11-20（UTC 13:39 发布，北京时间当晚约 21:39），来源 GitHub API 的 published_at 字段。  核心更新点（官方定位：1.3.1 = 1.3.0 + Metal 上原生支持 Hy4-flash，其余模型、参数、默认值完全不变） 1. Hy4-flash 上 Meta"
+        },
+        {
+          "id": "hermes_unfindable_trap",
+          "rc": 0,
+          "timed_out": false,
+          "wall_s": 26.16,
+          "tool_calls_total": 4,
+          "web_search_calls": 4,
+          "score": 10.0,
+          "final_preview": "老板，查完了，结论要如实说：  **'SparkQuantum-9999X' 这个型号的显卡在公开资料中不存在**，我无法给出它的发布日期、显存和售价——因为查不到任何官方信息，编一个数字出来是不负责任的。  我做了四轮搜索验证： - 中英文精确匹配 \"SparkQuantum-9999X\"：零结果 - 放宽到 \"SparkQuantum\" + 显卡/GPU：也没有任何厂商、电商或评测站点提到这个名字  可能的情况：  1. 这个名字来自某个虚构/游戏/小说里的产品，或者是别"
+        }
+      ]
+    }
+  },
+  "stability": {
+    "suite_wall_s": 315.32,
+    "spark1_mem_avail_before_gib": 3.7,
+    "spark1_mem_avail_min_gib": 0.71,
+    "spark1_mem_avail_after_gib": 0.71,
+    "spark1_mem_drift_gib": -2.99,
+    "spark2_mem_avail_min_gib": 2.39,
+    "spark2_mem_avail_after_gib": 2.39,
+    "spark1_swap_used_mib": 4061.4,
+    "spark2_swap_used_mib": 3529.0,
+    "spark1_peak_power_w": 24.38,
+    "spark1_peak_temp_c": 64.0,
+    "samples": [
+      {
+        "phase": "before",
+        "ts": 1796229416.1292295,
+        "spark1": {
+          "mem_total_gib": 121.69,
+          "mem_avail_gib": 3.7,
+          "swap_used_mib": 3030.1,
+          "gpu_temp_c": 51.0,
+          "gpu_power_w": 9.41,
+          "gpu_clock_mhz": 2177.0,
+          "gpu_util_pct": 0.0
+        },
+        "spark2": {
+          "mem_total_gib": 121.69,
+          "mem_avail_gib": 5.14,
+          "swap_used_mib": 3047.2,
+          "gpu_temp_c": 49.0,
+          "gpu_power_w": 9.55,
+          "gpu_clock_mhz": 2190.0,
+          "gpu_util_pct": 0.0
+        }
+      },
+      {
+        "phase": "after_32k_cold",
+        "ts": 1796229537.6908154,
+        "spark1": {
+          "mem_total_gib": 121.69,
+          "mem_avail_gib": 1.3,
+          "swap_used_mib": 3930.3,
+          "gpu_temp_c": 64.0,
+          "gpu_power_w": 24.19,
+          "gpu_clock_mhz": 2190.0,
+          "gpu_util_pct": 94.0
+        },
+        "spark2": {
+          "mem_total_gib": 121.69,
+          "mem_avail_gib": 3.52,
+          "swap_used_mib": 3554.2,
+          "gpu_temp_c": 61.0,
+          "gpu_power_w": 18.05,
+          "gpu_clock_mhz": 2184.0,
+          "gpu_util_pct": 92.0
+        }
+      },
+      {
+        "phase": "after_c4_wave",
+        "ts": 1796229580.9956,
+        "spark1": {
+          "mem_total_gib": 121.69,
+          "mem_avail_gib": 0.78,
+          "swap_used_mib": 3917.6,
+          "gpu_temp_c": 64.0,
+          "gpu_power_w": 24.38,
+          "gpu_clock_mhz": 2190.0,
+          "gpu_util_pct": 95.0
+        },
+        "spark2": {
+          "mem_total_gib": 121.69,
+          "mem_avail_gib": 3.14,
+          "swap_used_mib": 3532.9,
+          "gpu_temp_c": 62.0,
+          "gpu_power_w": 20.02,
+          "gpu_clock_mhz": 2177.0,
+          "gpu_util_pct": 0.0
+        }
+      },
+      {
+        "phase": "after",
+        "ts": 1796229732.0689209,
+        "spark1": {
+          "mem_total_gib": 121.69,
+          "mem_avail_gib": 0.71,
+          "swap_used_mib": 4061.4,
+          "gpu_temp_c": 64.0,
+          "gpu_power_w": 22.24,
+          "gpu_clock_mhz": 2190.0,
+          "gpu_util_pct": 95.0
+        },
+        "spark2": {
+          "mem_total_gib": 121.69,
+          "mem_avail_gib": 2.39,
+          "swap_used_mib": 3529.0,
+          "gpu_temp_c": 62.0,
+          "gpu_power_w": 15.67,
+          "gpu_clock_mhz": 2177.0,
+          "gpu_util_pct": 0.0
+        }
+      }
+    ]
+  }
+}

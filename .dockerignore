@@ -1,0 +1,19 @@
+# Keep Docker build context minimal (~350 KB: Dockerfile + patches/ + vllm_looped_qwen38/) and secret-free
+.git
+.gitignore
+.env
+.env.*
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+*.log
+README.md
+README_CN.md
+CHANGELOG.md
+THIRD-PARTY-NOTICES.md
+LICENSE
+benchmarks/
+docs/
+scripts/
+tests/
